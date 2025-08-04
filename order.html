@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShoxFastFood | Buyurtma</title>
+  <link rel="stylesheet" href="stylee.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🍟 ShoxFastFood</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Bosh sahifa</a></li>
+      <li><a href="menu.html">Menyu</a></li>
+      <li><a href="order.html">Buyurtma</a></li>
+      <li><a href="gallery.html">Galereya</a></li>
+      <li><a href="review.html" class="active">Sharhlar</a></li>
+      <li><a href="about.html">Biz haqimizda</a></li>
+      <li><a href="contact.html">Aloqa</a></li>
+    </ul>
+  </nav>
+
+  <br><br>
+  <!-- Buyurtma Form -->
+  <section class="order-section">
+    <h2>🍕 Buyurtma berish</h2>
+    <form id="orderForm" class="order-form">
+      <label for="name">Ismingiz:</label>
+      <input type="text" id="name" name="name" placeholder="Ismingizni kiriting" required />
+
+      <label for="phone">Telefon raqam:</label>
+      <input type="tel" id="phone" name="phone" placeholder="+998 90 123 45 67" required />
+
+      <label for="food">Taom tanlang:</label>
+      <select id="food" name="food" required>
+        <option value="">-- Tanlang --</option>
+        <option>Cheeseburger</option>
+        <option>Pepperoni Pizza</option>
+        <option>Shaurma</option>
+        <option>Cola</option>
+        <option>Fri kartoshka</option>
+        <option>Hot Dog</option>
+        <option>Muzqaymoq</option>
+      </select>
+
+      <label for="message">Qo‘shimcha izoh:</label>
+      <textarea id="message" name="message" rows="3" placeholder="Masalan: Kamroq achchiq bo‘lsin 😊"></textarea>
+
+      <button type="submit">✅ Buyurtma berish</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Shoxjaxon Fast Food</p>
+  </footer>
+
+  <script src="mainn.js"></script>
+</body>
+</html>
